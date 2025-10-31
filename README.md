@@ -32,8 +32,10 @@ Public Route
 curl http://localhost:3000/public
 Protected Route
 
-curl -H "Authorization: Bearer mysecrettoken" http://localhost:3000/protected
+curl -H "Authorization: Bearer mysecrettoken" http://localhost:3000/
+
 📜 Output Example
+
 Logs each request with method, URL, and timestamp
 
 Returns 401 if token is missing or incorrect
